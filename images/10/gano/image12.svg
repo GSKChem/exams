@@ -1,0 +1,67 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_2" width="151" height="150">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M723.8 1135.6L875.4 1135.6L875.4 1285.8L723.8 1285.8z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L113.25 0L113.25 112.5L0 112.5z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -543 -852)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4067.1047 5904.8887L4171.025 5844.884" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4081.5046 5913.202L4171.027 5861.5107" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4067.1047 5904.8887L4067.1047 6024.899" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4067.1047 6024.899L4171.025 6084.9043" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4081.5046 6016.586L4171.027 6068.2773" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4171.025 6084.9043L4275.0054 6024.899" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4275.0054 6024.899L4275.0054 5904.8887" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4260.604 6016.5825L4260.604 5913.2056" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4275.0054 5904.8887L4171.025 5844.884" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="4145.1914" y="5754.5903" style="fill:#000000;font-family:42dot Sans Light;" font-size="66.666664">
+OMOM
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4171.025 5844.884L4171.025 5763.963" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4067.1047 5904.8887L3963.1843 5844.884" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3833.3704" y="5934.6055" style="fill:#000000;font-family:42dot Sans Light;" font-size="66.666664">
+O
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3963.1843 5844.884L3891.1604 5886.4473" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3859.2039 5943.978L3859.2039 6024.899" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3859.2039 6024.899L3755.2837 6084.9043" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3755.2837 6084.9043L3755.2837 6204.9746" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3769.6921 6093.2227L3769.6921 6196.6567" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3755.2837 6204.9746L3859.2039 6264.98" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3859.2039 6264.98L3963.1843 6204.9746" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3963.1843 6204.9746L3963.1843 6084.9043" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3948.776 6196.6543L3948.776 6093.225" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3963.1843 6084.9043L3859.2039 6024.899" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3833.3704" y="6414.707" style="fill:#000000;font-family:42dot Sans Light;" font-size="66.666664">
+O
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3866.4043 6260.8247L3866.4043 6348.623" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3852.0032 6260.8223L3852.0032 6348.623" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3636.6443" y="5994.611" style="fill:#000000;font-family:42dot Sans Light;" font-size="66.666664">
+MeO
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3859.2039 6024.899L3788.5605 5984.1084" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4050.9287 6024.691C 4050.9287 6026.1636 4050.343 6027.5776 4049.3015 6028.619C 4048.26 6029.6606 4046.846 6030.2466 4045.373 6030.2466C 4043.9001 6030.2466 4042.486 6029.6606 4041.4446 6028.619C 4040.403 6027.5776 4039.8174 6026.1636 4039.8174 6024.691C 4039.8174 6023.2183 4040.403 6021.804 4041.4446 6020.7627C 4042.486 6019.721 4043.9001 6019.1353 4045.373 6019.1353C 4046.846 6019.1353 4048.26 6019.721 4049.3015 6020.7627C 4050.343 6021.804 4050.9287 6023.2183 4050.9287 6024.691" stroke="none"  fill="#000000" fill-rule="evenodd" />
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

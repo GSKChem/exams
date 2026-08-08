@@ -1,0 +1,105 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_3" width="349" height="37">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M333.80002 865L683.60004 865L683.60004 902.8L333.80002 902.8z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L261.75 0L261.75 27.75L0 27.75z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -250.5 -648.75)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M2285.0986 4434.402L2599.1584 4434.402L2599.1584 4442.402L2285.0986 4442.402" stroke="none"  fill="#000000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M2670.5 4438.402C 2670.5 4438.402 2587.824 4459.244 2587.824 4459.244C 2587.824 4459.244 2598.1584 4447.5205 2598.1584 4438.402C 2598.1584 4428.8457 2587.824 4416.559 2587.824 4416.559C 2587.824 4416.559 2670.5 4438.402 2670.5 4438.402C 2670.5 4438.402 2670.5 4438.402 2670.5 4438.402z" stroke="#000000" stroke-width="1"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M2670.5 4438.402C 2670.5 4438.402 2587.824 4459.244 2587.824 4459.244C 2587.824 4459.244 2598.1584 4447.5205 2598.1584 4438.402C 2598.1584 4428.8457 2587.824 4416.559 2587.824 4416.559C 2587.824 4416.559 2670.5 4438.402 2670.5 4438.402C 2670.5 4438.402 2670.5 4438.402 2670.5 4438.402z" stroke="none"  fill="#000000" fill-rule="nonzero" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2356.6597" y="4422.2725" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+-35
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2467.9097" y="4429.2725" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+℃
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1685.8793" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+B
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1741.4619" y="4481.3394" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+5
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1772.7119" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+H
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1832.8926" y="4481.3394" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+11
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1895.3926" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1916.226" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="1937.0593" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
++ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2004.976" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2025.8093" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+2 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2088.3093" y="4463.423" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+NH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2208.6707" y="4481.3394" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+3
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2726.291" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+[(NH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2902.3196" y="4482.769" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+3
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2933.5696" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+)
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2961.4863" y="4482.769" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2992.7363" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+BH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3108.4995" y="4482.769" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3139.7495" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+][B
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3250.8335" y="4482.769" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+4
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3282.0835" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+H
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3342.2642" y="4482.769" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+9
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3373.5142" y="4464.8525" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+]
+							</text>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

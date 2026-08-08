@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="139px" height="209px" viewBox="0 0 139 209" style="background-color: #ffffff00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" >
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3269.59,2082.54 L 3281.59,2089.46 L 3281.59,2370.54 L 3269.59,2377.46 L 3269.59,2082.54 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3269.59,2377.46 L 3281.59,2370.54 L 3525,2511.07 L 3525,2524.93 L 3269.59,2377.46 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3324.43,2349.27 L 3330.43,2338.87 L 3528,2452.94 L 3522,2463.34 L 3324.43,2349.27 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3525,2524.93 L 3525,2511.07 L 3768.42,2370.54 L 3780.42,2377.46 L 3525,2524.93 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3780.42,2377.46 L 3768.42,2370.54 L 3768.42,2089.46 L 3780.42,2082.54 L 3780.42,2377.46 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3780.42,2082.54 L 3768.42,2089.46 L 3525,1948.93 L 3525,1942 L 3531,1938.54 L 3780.42,2082.54 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3725.58,2110.73 L 3719.58,2121.13 L 3522,2007.06 L 3528,1996.66 L 3725.58,2110.73 Z " />
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3519,1938.54 L 3525,1942 L 3525,1948.93 L 3281.59,2089.46 L 3269.59,2082.54 L 3519,1938.54 Z " />
+<text x="0" y="0" stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 43.8434 42.4)" font-style="normal" font-weight="normal" font-size="200px" font-family="Arial" >
+OMe</text>
+<path stroke="none" fill="#000000" transform="matrix(0.2 0 0 0.2 -645.6 -304)" d="M 3531,1938.54 L 3525,1942 L 3519,1938.54 L 3519,1765.41 L 3531,1765.41 L 3531,1938.54 Z " />
+</svg>

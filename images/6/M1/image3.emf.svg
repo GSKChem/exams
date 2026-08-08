@@ -1,0 +1,72 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_4" width="152" height="93">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M87.36 241.28L240.31999 241.28L240.31999 334.4L87.36 334.4z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L114 0L114 69.75L0 69.75z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -66 -181.5)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<text transform="matrix(0.16 0 0 0.16 0 0)" x="817.64923" y="1848.8334" style="fill:#000000;font-family:42dot Sans Light;" font-size="100">
+B
+							</text>
+							<text transform="matrix(0.16 0 0 0.16 0 0)" x="1176.9109" y="1855.0813" style="fill:#000000;font-family:42dot Sans Light;" font-size="100">
+B
+							</text>
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1192.2152 1748.9763C 1129.4781 1655.5956 1002.7585 1630.7224 909.3778 1693.4595C 889.6926 1706.6848 872.3451 1723.3757 858.3704 1742.5363" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1244.416 1776.543L1386.9653 1633.9937" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1249.9578 1850.4282L1386.9653 1987.4357" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M810.9774 1764.4615L674.2617 1627.7457" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M800.9854 1833.3326L634.5445 1929.4274" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.16 0 0 0.16 0 0)" x="989.16406" y="1664.5165" style="fill:#000000;font-family:42dot Sans Light;" font-size="100">
+H
+							</text>
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M860.1374 1856.5698C 924.0455 1949.153 1051.0682 1972.4283 1143.6514 1908.5201C 1161.5094 1896.1932 1177.3782 1880.9934 1190.4624 1863.6826" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<text transform="matrix(0.16 0 0 0.16 0 0)" x="989.16406" y="2027.645" style="fill:#000000;font-family:42dot Sans Light;" font-size="100">
+H
+							</text>
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M742.9728 1543.8428L759.03827 1527.7772" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M710.8417 1575.9739L726.9072 1559.9083" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M678.7106 1608.105L694.7761 1592.0394" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M646.5795 1640.236L662.6451 1624.1704" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M614.4484 1672.3671L630.514 1656.3015" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M582.3174 1704.4982L598.3829 1688.4326" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M680.2977 2021.014L691.6578 2040.6902" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M657.57764 1981.6616L668.9377 2001.3379" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M634.8575 1942.3092L646.2175 1961.9855" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M612.1374 1902.9569L623.49744 1922.633" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M589.4173 1863.6045L600.77734 1883.2806" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M566.6972 1824.2521L578.05725 1843.9282" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1457.3308 1703.7462L1473.3962 1719.8118" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1425.1997 1671.6151L1441.2653 1687.6807" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1393.0686 1639.484L1409.1342 1655.5496" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1360.9375 1607.353L1377.003 1623.4186" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1328.8064 1575.2219L1344.872 1591.2875" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1296.6754 1543.0908L1312.7408 1559.1564" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1465.6615 1909.3524L1481.727 1893.2869" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1433.5304 1941.4835L1449.596 1925.418" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1401.3993 1973.6146L1417.4648 1957.5491" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1369.2682 2005.7457L1385.3337 1989.6802" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1337.1371 2037.8768L1353.2026 2021.8113" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.16 0 0 0.16 0 0)" d="M1305.006 2070.008L1321.0715 2053.9424" stroke="#000000" stroke-width="8"  stroke-linecap="round" fill="none" />
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

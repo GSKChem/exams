@@ -1,0 +1,38 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_3" width="64" height="68">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M220.6 967.60004L284.6 967.60004L284.6 1036L220.6 1036z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L48 0L48 51L0 51z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -165.75 -726)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1138.2098 5111.55L1388.2098 5111.55" stroke="#FF0000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1388.2098 5111.55L1263.2098 4895.0435" stroke="#FF0000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1263.2098 4895.0435L1138.2098 5111.55" stroke="#FF0000" stroke-width="8"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1120.3627 5141.7305L1156.4738 5141.7305L1156.4738 5148.7305L1120.3627 5148.7305" stroke="none"  fill="#FF0000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1134.9182 5127.175L1141.9182 5127.175L1141.9182 5163.286L1134.9182 5163.286" stroke="none"  fill="#FF0000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1244.9459 4857.863L1281.057 4857.863L1281.057 4864.863L1244.9459 4864.863" stroke="none"  fill="#FF0000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1369.9459 5141.7305L1406.057 5141.7305L1406.057 5148.7305L1369.9459 5148.7305" stroke="none"  fill="#FF0000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M1384.5015 5127.175L1391.5015 5127.175L1391.5015 5163.286L1384.5015 5163.286" stroke="none"  fill="#FF0000" fill-rule="evenodd" />
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,84 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_1" width="377" height="173">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M497.6 853L875.2 853L875.2 1026.6L497.6 1026.6z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L282.75 0L282.75 129.75L0 129.75z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -373.5 -640.5)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2505" y="4418.2" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+C
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M2645 4376L3180.7737 4376L3180.7737 4384L2645 4384" stroke="none"  fill="#000000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3252.1152 4380C 3252.1152 4380 3169.4392 4400.8423 3169.4392 4400.8423C 3169.4392 4400.8423 3179.7737 4389.1187 3179.7737 4380C 3179.7737 4370.444 3169.4392 4358.157 3169.4392 4358.157C 3169.4392 4358.157 3252.1152 4380 3252.1152 4380C 3252.1152 4380 3252.1152 4380 3252.1152 4380z" stroke="#000000" stroke-width="1"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3252.1152 4380C 3252.1152 4380 3169.4392 4400.8423 3169.4392 4400.8423C 3169.4392 4400.8423 3179.7737 4389.1187 3179.7737 4380C 3179.7737 4370.444 3169.4392 4358.157 3169.4392 4358.157C 3169.4392 4358.157 3252.1152 4380 3252.1152 4380C 3252.1152 4380 3252.1152 4380 3252.1152 4380z" stroke="none"  fill="#000000" fill-rule="nonzero" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2732.4097" y="4365.3335" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+333K, 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2959.2568" y="4365.3335" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+24h
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2771.6665" y="4462.417" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+benzene
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3325" y="4416.5337" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+[ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3383.3333" y="4416.5337" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+M
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3477.9165" y="4437.4" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="75">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3515.4165" y="4416.5337" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+ 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3540.4165" y="4416.5337" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+]
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3713.008 4382.6665L4201.6665 4382.6665L4201.6665 4390.6665L3713.008 4390.6665" stroke="none"  fill="#000000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3641.6665 4386.6665C 3641.6665 4386.6665 3724.3425 4364.824 3724.3425 4364.824C 3724.3425 4364.824 3714.008 4377.1104 3714.008 4386.6665C 3714.008 4395.785 3724.3425 4407.5093 3724.3425 4407.5093C 3724.3425 4407.5093 3641.6665 4386.6665 3641.6665 4386.6665C 3641.6665 4386.6665 3641.6665 4386.6665 3641.6665 4386.6665z" stroke="#000000" stroke-width="1"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3641.6665 4386.6665C 3641.6665 4386.6665 3724.3425 4364.824 3724.3425 4364.824C 3724.3425 4364.824 3714.008 4377.1104 3714.008 4386.6665C 3714.008 4395.785 3724.3425 4407.5093 3724.3425 4407.5093C 3724.3425 4407.5093 3641.6665 4386.6665 3641.6665 4386.6665C 3641.6665 4386.6665 3641.6665 4386.6665 3641.6665 4386.6665z" stroke="none"  fill="#000000" fill-rule="nonzero" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="4291.6665" y="4429.8667" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+B
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3867.7432" y="4362" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+KC
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3983.5066" y="4379.9165" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+8
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="4014.7566" y="4362" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+, 
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3815" y="4474.0835" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+benzene
+							</text>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3437.6665 4476.6665L3445.6665 4476.6665L3445.6665 4892.7354L3437.6665 4892.7354" stroke="none"  fill="#000000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3441.6665 4964.0767C 3441.6665 4964.0767 3419.824 4881.401 3419.824 4881.401C 3419.824 4881.401 3432.1106 4891.7354 3441.6665 4891.7354C 3450.7852 4891.7354 3462.5093 4881.401 3462.5093 4881.401C 3462.5093 4881.401 3441.6665 4964.0767 3441.6665 4964.0767C 3441.6665 4964.0767 3441.6665 4964.0767 3441.6665 4964.0767z" stroke="#000000" stroke-width="1"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3441.6665 4964.0767C 3441.6665 4964.0767 3419.824 4881.401 3419.824 4881.401C 3419.824 4881.401 3432.1106 4891.7354 3441.6665 4891.7354C 3450.7852 4891.7354 3462.5093 4881.401 3462.5093 4881.401C 3462.5093 4881.401 3441.6665 4964.0767 3441.6665 4964.0767C 3441.6665 4964.0767 3441.6665 4964.0767 3441.6665 4964.0767z" stroke="none"  fill="#000000" fill-rule="nonzero" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3418.3333" y="5093.2" style="fill:#000000;font-family:42dot Sans Light;font-weight:bold;" font-size="100">
+D
+							</text>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_5" width="246" height="38">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M512.60004 1028.8L759 1028.8L759 1067.4L512.60004 1067.4z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L184.5 0L184.5 28.5L0 28.5z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -384.75 -771.75)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M2791.1523 5257.421L3025.7163 5257.421L3025.7163 5265.421L2791.1523 5265.421" stroke="none"  fill="#000000" fill-rule="evenodd" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3097.0576 5261.421C 3097.0576 5261.421 3014.3818 5282.263 3014.3818 5282.263C 3014.3818 5282.263 3024.7163 5270.5396 3024.7163 5261.421C 3024.7163 5251.8647 3014.3818 5239.578 3014.3818 5239.578C 3014.3818 5239.578 3097.0576 5261.421 3097.0576 5261.421C 3097.0576 5261.421 3097.0576 5261.421 3097.0576 5261.421z" stroke="#000000" stroke-width="1"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M3097.0576 5261.421C 3097.0576 5261.421 3014.3818 5282.263 3014.3818 5282.263C 3014.3818 5282.263 3024.7163 5270.5396 3024.7163 5261.421C 3024.7163 5251.8647 3014.3818 5239.578 3014.3818 5239.578C 3014.3818 5239.578 3097.0576 5261.421 3097.0576 5261.421C 3097.0576 5261.421 3097.0576 5261.421 3097.0576 5261.421z" stroke="none"  fill="#000000" fill-rule="nonzero" />
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2580.5667" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+B
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2636.1494" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2667.3994" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+H
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2727.58" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+6
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3134.131" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+[BH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3277.6453" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3308.8953" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+(NH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3457.173" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+3
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3488.423" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+)
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3516.3398" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+2
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3547.5898" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+][BH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3718.8545" y="5305.5947" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+4
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="3750.1045" y="5287.678" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+]
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2844.0789" y="5241.3223" style="fill:#000000;font-family:42dot Sans Light;" font-size="83.333336">
+NH
+							</text>
+							<text transform="matrix(0.2 0 0 0.2 0 0)" x="2964.4402" y="5259.239" style="fill:#000000;font-family:42dot Sans Light;" font-size="62.5">
+3
+							</text>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="body_1" width="33" height="20">
+
+<defs>
+							<clipPath  id="1">
+
+								<path  clip-rule="evenodd"  d="M826.2 1266L859.60004 1266L859.60004 1286.6L826.2 1286.6z" />							</clipPath>
+</defs>
+
+<g transform="matrix(1.3333334 0 0 1.3333334 0 0)">
+	<path  d="M0 0L24.75 0L24.75 15L0 15z" stroke="none"  fill="none" fill-rule="evenodd" />
+	<g transform="matrix(0.75 0 0 0.75 -620.25 -950.25)">
+		<g>
+			<g>
+				<g>
+					<g transform="matrix(1 0 0 1 0 0)">
+						<g>
+						</g>
+						<g clip-path="url(#1)" >
+						</g>
+						<g>
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4149.18 6413.38L4253.103 6353.38" stroke="#000000" stroke-width="5"  stroke-linecap="round" fill="none" />
+							<path transform="matrix(0.2 0 0 0.2 0 0)" d="M4280.3906 6353.5884C 4280.3906 6355.061 4279.8047 6356.475 4278.763 6357.5166C 4277.7217 6358.558 4276.3076 6359.144 4274.835 6359.144C 4273.3623 6359.144 4271.948 6358.558 4270.9067 6357.5166C 4269.865 6356.475 4269.2793 6355.061 4269.2793 6353.5884C 4269.2793 6352.1157 4269.865 6350.7017 4270.9067 6349.66C 4271.948 6348.6187 4273.3623 6348.0327 4274.835 6348.0327C 4276.3076 6348.0327 4277.7217 6348.6187 4278.763 6349.66C 4279.8047 6350.7017 4280.3906 6352.1157 4280.3906 6353.5884" stroke="none"  fill="#000000" fill-rule="evenodd" />
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
