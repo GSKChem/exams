@@ -57,9 +57,9 @@
 #show heading.where(level: 2): set text(size: 13pt, weight: "bold")
 #let s(it: "")=strong(body: it)
 #set par(spacing: 1em)
-#align(
-  center,
-)[#text(size: 12pt, weight: "extrabold")[第一届Lunatic ChO化学奥林匹克联赛试题参考答案]]
+#align(center)[#text(
+    size: 12pt, weight: "extrabold",
+  )[第一届Lunatic ChO化学奥林匹克联赛试题参考答案]]
 #align(center)[#text(weight: "extralight")[2026年7月24日]]
 
 提示：1）答案共42页。请仔细核对。#linebreak()
@@ -92,8 +92,10 @@ NaBr 并搅拌，生成暗紫色的 #strong[H] 溶液。#linebreak()
 #strong[1-1] 通过推导与计算，写出 #strong[A]–#strong[H] 的化学式。
 #answer-box[
   #align(left)[#strong[1-1]]
-  #align(center)[
-   #r[A：$"Cu""Cl"_2$；B：$"Cu"S$；C：$H_2["Cu""Cl"_4]$；D：$"Cu"C_2O_4$；E：$"Na"_2["Cu"(C_2O_4)_2]$；\ F：$"Cu""Br"_2$；G：$"Br"_2$；H：$"Na"_2["Cu""Br"_4]$]#linebreak()
+  #align(
+    center,
+  )[
+    #r[A：$"Cu""Cl"_2$；B：$"Cu"S$；C：$H_2["Cu""Cl"_4]$；D：$"Cu"C_2O_4$；E：$"Na"_2["Cu"(C_2O_4)_2]$；\ F：$"Cu""Br"_2$；G：$"Br"_2$；H：$"Na"_2["Cu""Br"_4]$]#linebreak()
     （A,B,F,G各0.5分，C,D,E,H各1分，共6分）#linebreak()
     由增重约12.59%推断$n=2,m=2$，得$M=64.135$对应Cu；CuS不溶于水和稀酸，王水生成氯铜酸$H_2["Cu""Cl"_4]$，稀释得$"Cu""Cl"_2$；草酸钠过量生成$"Na"_2["Cu"(C_2O_4)_2]$；$"Cu"C_2O_4$与HBr得$"Cu""Br"_2$，加热歧化得$"Br"_2$，加NaBr生成$"Na"_2["Cu""Br"_4]$。
   ]
@@ -114,31 +116,38 @@ NaBr 并搅拌，生成暗紫色的 #strong[H] 溶液。#linebreak()
 
 #strong[1-2-3] 向 #strong[M] 的一种硫酸盐与 KBr 的混合水溶液中通入 $S O_2$，生成淡黄色的 #strong[F'] 沉淀，写出该反应的化学方程式。
 #answer-box[
-#align(left)[#strong[1-2-1]]
-#align(center)[
-\ 计算该反应的转变温度反应的化学方程式为：$ 2 bold(F) (s) = 2 bold(F') (s) + bold(G) (g) $ 根据表中数据计算反应的标准摩尔焓变和标准摩尔熵变： $ Delta_r H_m^o = [2 times (- 104.6) + 30.91] - [2 times (- 141.8)] = 105.31 "kJ" \/ "mol" = 105310 J \/ "mol" $  $ Delta_r S_m^o = [2 times 96.1 + 245.46] - [2 times 126.0] = 185.66 J \/ ("mol" dot.c K)} $ 反应转变温度即为 $Delta_r G_m^o = 0$ 时的温度： $ T = (Delta_r H_m^o)/(Delta_r S_m^o) = 105310/185.66 approx r(567.2 K) $
-（焓变熵变算对一个就有过程分（1分）,结果2分，共3分）
-]
-\
-#align(left)[#strong[1-2-2]]
-#align(center)[
-在在温度为 $T = 600 "K"$ 时，反应的标准摩尔吉布斯自由能变为：
+  #align(left)[#strong[1-2-1]]
+  #align(
+    center,
+  )[
+    \ 计算该反应的转变温度反应的化学方程式为：$ 2 bold(F) (s) = 2 bold(F') (s) + bold(G) (g) $ 根据表中数据计算反应的标准摩尔焓变和标准摩尔熵变： $ Delta_r H_m^o = [2 times (- 104.6) + 30.91] - [2 times (- 141.8)] = 105.31 "kJ" \/ "mol" = 105310 J \/ "mol" $ $ Delta_r S_m^o = [2 times 96.1 + 245.46] - [2 times 126.0] = 185.66 J \/ ("mol" dot.c K)} $ 反应转变温度即为 $Delta_r G_m^o = 0$ 时的温度： $ T = (Delta_r H_m^o)/(Delta_r S_m^o) = 105310/185.66 approx r(567.2 K) $
+    （焓变熵变算对一个就有过程分（1分）,结果2分，共3分）
+  ]
+  \
+  #align(left)[#strong[1-2-2]]
+  #align(
+    center,
+  )[
+    在在温度为 $T = 600 "K"$ 时，反应的标准摩尔吉布斯自由能变为：
 
-$ Delta_r G_m^o (600 "K") = Delta_r H_m^o - T Delta_r S_m^o = 105310 - 600 times 185.66 = -6086 "J" "/" "mol" $
+    $ Delta_r G_m^o (600 "K") = Delta_r H_m^o - T Delta_r S_m^o = 105310 - 600 times 185.66 = -6086 "J" "/" "mol" $
 
-根据 $Delta_r G_m^o = - R T ln K^o$，计算标准平衡常数：
+    根据 $Delta_r G_m^o = - R T ln K^o$，计算标准平衡常数：
 
-$ ln K^o = (-(-6086))/(8.314 times 600) approx 1.22 => K^o approx 3.39 $
+    $ ln K^o = (-(-6086))/(8.314 times 600) approx 1.22 => K^o approx 3.39 $
 
-该反应的平衡常数表达式为 $K^o = (p("G"))/(p^o)$，所以G的最大分压为：
+    该反应的平衡常数表达式为 $K^o = (p("G"))/(p^o)$，所以G的最大分压为：
 
-$ p("G") = K^o times p^o = 3.39 times 10^5 "Pa" $（或写为 $3.39 "atm"$，$343 "kPa"$）\
-（K 1分，结果2分，共3分） \
-]
-#align(left)[#strong[1-2-3]]
-#align(center)[
-$ 2 "CuSO"_4 + 2 "KBr" + "SO"_2 + 2 "H"_2"O" -> 2 "CuBr" + 2 "H"_2"SO"_4 + "K"_2"SO"_4 $
-（2分）]
+    $ p("G") = K^o times p^o = 3.39 times 10^5 "Pa" $（或写为 $3.39 "atm"$，$343 "kPa"$）\
+    （K 1分，结果2分，共3分） \
+  ]
+  #align(left)[#strong[1-2-3]]
+  #align(
+    center,
+  )[
+    $ 2 "CuSO"_4 + 2 "KBr" + "SO"_2 + 2 "H"_2"O" -> 2 "CuBr" + 2 "H"_2"SO"_4 + "K"_2"SO"_4 $
+    （2分）
+  ]
 ]
 #linebreak()
 
@@ -158,37 +167,47 @@ $ 2 "CuSO"_4 + 2 "KBr" + "SO"_2 + 2 "H"_2"O" -> 2 "CuBr" + 2 "H"_2"SO"_4 + "K"_2
 
 #strong[1-3-5] 若将 #strong[I] 中的阴离子全部替换为 Cl，$n$ 的最大值将会上升，试解释原因。
 #answer-box[
-#align(left)[#strong[1-3-1]]
-#align(center)[
-三甲胺与一氯乙酸发生$S N 2$反应，氮进攻α碳取代氯，离去氯离子与羧基氢形成HCl，被碳酸钠中和。甜菜碱为内盐：
-#linebreak()
-#image("images/1/betaine.svg", width:20%)
-（3分）
-]
-#align(left)[#strong[1-3-2]]
-#align(center)[
-氨基酸存在内盐与常规形式的互变异构平衡，偶极矩是两者加权平均；甜菜碱几乎完全以内盐形式存在，平衡强烈偏向内盐，故偶极矩很大。#linebreak()
-（1分）
-]
+  #align(left)[#strong[1-3-1]]
+  #align(
+    center,
+  )[
+    三甲胺与一氯乙酸发生$S N 2$反应，氮进攻α碳取代氯，离去氯离子与羧基氢形成HCl，被碳酸钠中和。甜菜碱为内盐：
+    #linebreak()
+    #image("images/1/betaine.svg", width: 20%)
+    （3分）
+  ]
+  #align(left)[#strong[1-3-2]]
+  #align(
+    center,
+  )[
+    氨基酸存在内盐与常规形式的互变异构平衡，偶极矩是两者加权平均；甜菜碱几乎完全以内盐形式存在，平衡强烈偏向内盐，故偶极矩很大。#linebreak()
+    （1分）
+  ]
 
-#align(left)[#strong[1-3-3]]
-#align(center)[
-配合物为#r[$ ["Cu"_2("C"_5"H"_11"O"_2"N")_4"Br"_2]"Br"_2 $]#linebreak()
-设$["Cu"_2("L")_y"Br"_(2n-y)]"Br"_(2n-y)$，由N与外界Br个数比2:1得$4n-2y=x$，\ 结合式量解得$n=y=2$
-（分析2分，I的化学式2分 共4分）
-]
+  #align(left)[#strong[1-3-3]]
+  #align(
+    center,
+  )[
+    配合物为#r[$ ["Cu"_2("C"_5"H"_11"O"_2"N")_4"Br"_2]"Br"_2 $]#linebreak()
+    设$["Cu"_2("L")_y"Br"_(2n-y)]"Br"_(2n-y)$，由N与外界Br个数比2:1得$4n-2y=x$，\ 结合式量解得$n=y=2$
+    （分析2分，I的化学式2分 共4分）
+  ]
 
-#align(left)[#strong[1-3-4]]
-#align(center)[
-实际结构类似乙酸铜二聚体，四个甜菜碱桥联两个Cu#super[2+]，轴向各一个$"Br"^-$，外界两个$"Br"^-$。#linebreak()
-#image("images/1/phw.svg", width:40%)
-（3分）
-]
-#align(left)[#strong[1-3-5]]
-#align(center)[
-$"Br"^-$半径显著大于$"Cl"^-$，占据甜菜碱围成的[001]方向空间，挤走水分子。氯化物中无序的4个水分子在溴化物中缩减为2个位置固定的水分子（通过氢键）。#linebreak()
-（答到半径差异即可，共1分）
-]
+  #align(left)[#strong[1-3-4]]
+  #align(
+    center,
+  )[
+    实际结构类似乙酸铜二聚体，四个甜菜碱桥联两个Cu#super[2+]，轴向各一个$"Br"^-$，外界两个$"Br"^-$。#linebreak()
+    #image("images/1/phw.svg", width: 40%)
+    （3分）
+  ]
+  #align(left)[#strong[1-3-5]]
+  #align(
+    center,
+  )[
+    $"Br"^-$半径显著大于$"Cl"^-$，占据甜菜碱围成的[001]方向空间，挤走水分子。氯化物中无序的4个水分子在溴化物中缩减为2个位置固定的水分子（通过氢键）。#linebreak()
+    （答到半径差异即可，共1分）
+  ]
 ]
 #linebreak()
 #v(5em)
@@ -202,66 +221,77 @@ $"Br"^-$半径显著大于$"Cl"^-$，占据甜菜碱围成的[001]方向空间�
 
 #strong[2-1-1] 通过计算和分析写出 #strong[N] 的化学式。
 #answer-box[
-#align(left)[#strong[2-1-1]]
+  #align(left)[#strong[2-1-1]]
   #align(center)[$"Na"_2 ["Fe"("CN")_5 ("NO")]$\ （3分）]
-  ]
+]
 #linebreak()
 
 #strong[2-1-2] 画出 #strong[N] 的阴离子的结构式（需标明电荷与 Fe
 的配位多面体构型）。
 #answer-box[
-#align(left)[#strong[2-1-2]]
-  #align(center)[
+  #align(left)[#strong[2-1-2]]
+  #align(
+    center,
+  )[
     阴离子为 $["Fe"("CN")_5 ("NO")]^(2-)$，Fe 为#r[八面体]配位（五个 $("CN")^-$ 和一个 $("NO")^+$ 占据六个顶点）。
-    #image("images/2/lscw.svg", width:30%)
+    #image("images/2/lscw.svg", width: 30%)
     （1分）
   ]
-  ]
+]
 #linebreak()
 
 #strong[2-1-3] 写出上述过程中发生的总反应方程式。指出反应放出了哪些气体，并分别说明它们的产生原因。若碳酸钠加入的量不足，会导致哪种中间产物不能完全转化为产物，写出其化学式。并写出（#strong[G]）的主要组成成分。
 #answer-box[
   #align(left)[#strong[2-1-3]]
-  #align(center)[
+  #align(
+    center,
+  )[
     总反应方程式：
     $ "K"_4 ["Fe"("CN")_6] + 6 "HNO"_3 + "Na"_2"CO"_3 -> 4 "KNO"_3 + $
-    $ "NH"_4"NO"_3 + "H"_2"O" + 2 "CO"_2  + "Na"_2 ["Fe"("CN")_5 ("NO")] $ #linebreak()
-    放出的气体：#r[NO、NO₂]（来自硝酸的还原）、#r[CO₂]（来自 CN⁻ 的氧化，或碳酸根被酸化）。#linebreak()
+    $ "NH"_4"NO"_3 + "H"_2"O" + 2 "CO"_2 + "Na"_2 ["Fe"("CN")_5 ("NO")] $ #linebreak()
+    放出的气体：#r[NO、NO₂]（来自硝酸的还原）、#r[CO₂]（来自 CN⁻
+    的氧化，或碳酸根被酸化）。#linebreak()
     若碳酸钠不足，中间产物为 $("H"_2 ["Fe"("CN")_5 ("NO")])$，不能完全转化为目标物。#linebreak()
     (G) 的主要成分为 #r[KNO₃ 和 NH₄NO₃]
     （方程式2分，两个主要成分各0.5分，共3分）
   ]
-  ]
+]
 #linebreak()
 
 #strong[2-1-4] 一种难溶于水的盐具有与 #strong[N] 相同的阴离子，阳离子为 Cu#super[2+]。将这种盐加入饱和碳酸氢钠溶液，也可以得到 #strong[N]，同时产生一种沉淀和一种气体，写出反应的离子方程式。
 #answer-box[
-#align(left)[#strong[2-1-4]]
-  #align(center)[
+  #align(left)[#strong[2-1-4]]
+  #align(
+    center,
+  )[
     离子方程式：
-    $ "Cu" ["Fe"("CN")_5 ("NO")] + 2 "HCO"_3^- -> ["Fe"("CN")_5 ("NO")]^(2-) + "CuCO"_3  + "CO"_2  + "H"_2"O" $
-    （产生碳酸铜沉淀和CO₂）
-    \
+    $ "Cu" ["Fe"("CN")_5 ("NO")] + 2 "HCO"_3^- -> ["Fe"("CN")_5 ("NO")]^(2-) + "CuCO"_3 + "CO"_2 + "H"_2"O" $
+    （产生碳酸铜沉淀和CO₂） \
     如果认为生成碱式碳酸铜，也得满分，方程式：\
-    $ 2"Cu" ["Fe"("CN")_5 ("NO")] + 4 "HCO"_3^- -> 2 ["Fe"("CN")_5 ("NO")]^(2-) + "Cu"_2 "(OH)"_2 "CO"_3  + 3 "CO"_2  + "H"_2"O" $
+    $ 2"Cu" ["Fe"("CN")_5 ("NO")] + 4 "HCO"_3^- -> 2 ["Fe"("CN")_5 ("NO")]^(2-) + "Cu"_2 "(OH)"_2 "CO"_3 + 3 "CO"_2 + "H"_2"O" $
     （0.5分）
-  ]]
+  ]
+]
 #linebreak()
 
 #strong[2-1-5] 写出 #strong[N] 分子中铁原子的氧化数及其价层电子构型（用 d#super[n] 表示）。已知该配合物为低自旋态，判断其磁性。
 #answer-box[
-#align(left)[#strong[2-1-5]]
-  #align(center)[
+  #align(left)[#strong[2-1-5]]
+  #align(
+    center,
+  )[
     Fe 的氧化数为 #r[+2]；价层电子构型为 #r[$3d^6$]；低自旋下 $t_(2g)^6 e_g^0$，无未成对电子，呈 #r[反磁性]。\ （2分）
   ]
-  ]
+]
 #linebreak()
 
 #strong[2-1-6] 该配合物水溶液遇光会缓慢分解，溶液由红棕色逐渐变为蓝色。试分析蓝色产物的可能成分，并说明该物质呈现蓝色的原因。
 
 #answer-box[
   #align(left)[#strong[2-1-6]]
-  #align(center)[
+  #align(
+    center,
+  )[
     蓝色产物可能为 #r[普鲁士蓝] $("Fe"_4 ["Fe"("CN")_6]_3)$。\ 显色原因：#r[Fe(Ⅱ)-Fe(Ⅲ) 间的电荷转移跃迁]吸收红光，透射光呈蓝色。\ （物质0.5分，原因1分）
   ]
 ]
@@ -296,36 +326,41 @@ $"Br"^-$半径显著大于$"Cl"^-$，占据甜菜碱围成的[001]方向空间�
 
   #strong[2-2-2-3] 实验员发现第七组实验测得的 $epsilon$ 明显低于低浓度各点。指出可能导致这种偏差的原因。
   #answer-box[
-  #align(left)[#strong[2-2-1]]
-  #align(center)[
-    由 $A = epsilon b c$，$b=1.00 "cm"$，$epsilon = 2.50 times 10^4 "L"·"mol"^(-1)·"cm"^(-1)$，
-    当 $0.200 <= A <= 0.800$ 时，
-    $ c_min = 0.200/(2.50 times 10^4) = 8.00 times 10^(-6) "mol/L" $，
-    $ c_max = 0.800/(2.50 times 10^4) = 3.20 times 10^(-5) "mol/L" $
-    浓度范围为 #r[$ 8.0 times 10^(-6)$ ～ $3.2 times 10^(-5) "mol/L" $]
-    \ （2分）
+    #align(left)[#strong[2-2-1]]
+    #align(
+      center,
+    )[
+      由 $A = epsilon b c$，$b=1.00 "cm"$，$epsilon = 2.50 times 10^4 "L"·"mol"^(-1)·"cm"^(-1)$，
+      当 $0.200 <= A <= 0.800$ 时，
+      $ c_min = 0.200/(2.50 times 10^4) = 8.00 times 10^(-6) "mol/L" $，
+      $ c_max = 0.800/(2.50 times 10^4) = 3.20 times 10^(-5) "mol/L" $
+      浓度范围为 #r[$ 8.0 times 10^(-6)$ ～ $3.2 times 10^(-5) "mol/L" $]
+      \ （2分）
+    ]
+    #align(left)[#strong[2-2-2-1]]
+    #align(center)[
+      由标准系列线性回归（最小二乘法）得：$A = 0.06092 c$（忽略截距）。\
+      当 $c = 12.033 "μg/mL"$ 时，$X = 0.06092 times 12.033 approx 0.733$\
+      #r[X = 0.733]（图略）。 \ （0.5分）
+    ]
+    #align(left)[#strong[2-2-2-2]]
+    #align(
+      center,
+    )[
+      待测液吸光度 $A=0.374$，则 $c_测 = 0.374/0.06092 approx 6.139 "μg/mL"$\
+      100 mL 容量瓶中 N 的质量为 $6.139 times 100 = 613.9 "μg"$，\
+      原 250 mL 溶液的总质量为 $613.9 times (250/5) = 30695 "μg" =r[ 30.70 "mg"]$\
+      相对误差 $= (50 - 30.70)/50 times 100% = #r[38.6%]$
+      \ （过程1分，答案1分，共2分）
+    ]
+    #align(left)[#strong[2-2-2-3]]
+    #align(
+      center,
+    )[
+      高浓度 SV 溶液发生 #r[聚合]或#r[光化学分解]，导致实际浓度偏低，吸光度下降，偏离线性。
+      \ （1.5分）
+    ]
   ]
-  #align(left)[#strong[2-2-2-1]]
-  #align(center)[
-    由标准系列线性回归（最小二乘法）得：$A = 0.06092 c$（忽略截距）。\
-    当 $c = 12.033 "μg/mL"$ 时，$X = 0.06092 times 12.033 approx 0.733$\
-    #r[X = 0.733]（图略）。
-    \ （0.5分）
-  ]
-  #align(left)[#strong[2-2-2-2]]
-  #align(center)[
-    待测液吸光度 $A=0.374$，则 $c_测 = 0.374/0.06092 approx 6.139 "μg/mL"$\
-    100 mL 容量瓶中 N 的质量为 $6.139 times 100 = 613.9 "μg"$，\
-    原 250 mL 溶液的总质量为 $613.9 times (250/5) = 30695 "μg" =r[ 30.70 "mg"]$\
-    相对误差 $= (50 - 30.70)/50 times 100% = #r[38.6%]$
-    \ （过程1分，答案1分，共2分）
-  ]
-  #align(left)[#strong[2-2-2-3]]
-  #align(center)[
-    高浓度 SV 溶液发生 #r[聚合]或#r[光化学分解]，导致实际浓度偏低，吸光度下降，偏离线性。
-    \ （1.5分）
-  ]
-]
   #linebreak()
 ]
 #v(5em)
@@ -427,7 +462,9 @@ IRMOF 的孔径越大。但意外的是，当配体长到一定程度，合成�
 的拓扑结构可以更加完美地解决以上问题。观察下图中 nbo
 拓扑网格的示意图，给出该拓扑结构不会出现上述问题的原因。
 #linebreak()
-#figure(image("images/3/X12/image1.png", width: 15%), caption: [nbo拓扑结构示意])
+#figure(
+  image("images/3/X12/image1.png", width: 15%), caption: [nbo拓扑结构示意],
+)
 #answer-box[
   #align(left)[#strong[3-2-3-2]]
   #align(
@@ -515,7 +552,9 @@ Langmuir
 Langmuir 吸附的微分吸附熵（提示：吸附相标态定义为 $theta = 1/2$，气相标准态为 $p°$；考虑 $Delta S_"ads,m"$ 的等价物理含义）。
 #answer-box[
   #align(left)[#strong[3-5-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     $Delta S_("ads,m")$ 即为非标态吸附反应熵变，气相与吸附相偏摩尔熵之差。#linebreak()
     吸附相标态取 $theta = 1/2$（即 $["*"] = ["*A"]$），气相标态 $p^o$。#linebreak()
     非标态与标态熵变关系：
@@ -605,7 +644,9 @@ $sum_(i=0)^oo x^i = 1/(1-x), quad sum_(i=0)^oo i x^i = x/(1-x)^2$#linebreak()
 ]
 #linebreak()
 
-#figure(image("images/3/X12/image3.png", width: 60%), caption: [BET 等温线示意])#linebreak()
+#figure(
+  image("images/3/X12/image3.png", width: 60%), caption: [BET 等温线示意],
+)#linebreak()
 
 #strong[3-5-3] 以下为某 MOF 材料在 N#sub[2] 沸点（77 K，认为大气压为 1
 bar）下的吸附数据，请分别使用两种模型进行拟合，得出模型参数，并通过 $r$ 值判断哪种模型更加贴合实际。#linebreak()
@@ -627,10 +668,12 @@ bar）下的吸附数据，请分别使用两种模型进行拟合，得出模�
     将 $1/n$ 对 $1/p$ 线性回归，得
     $ 1/(n_m b) = 5.739 times 10^(-3) "bar" "mmol"^(-1) "g" $
     $ 1/n_m = 0.0484 "mmol"^(-1) "g" $ $ r = 0.996 $\
-]
+  ]
 ]
 #answer-box[
-#align(center)[
+  #align(
+    center,
+  )[
     故 $b = 8.433 "bar"^(-1) $ $ n_m = 20.66 "mmol" "g"^(-1)$
     BET方程线性化：
     $ n/n_m = (C p/p_0)/((1 + (C-1)(p/p_0))(1 - p/p_0)) $
@@ -658,17 +701,15 @@ V）。迄今为止，有关苯还原的报道十分有限，仅限于涉及I族
 
 #figure(image("images/4/X8 奇妙的苯阴离子 1 (2).svg", width: 30%))
 #answer-box[
-#align(left)[#strong[4-1]]
-#align(center)[
-#table(
-columns: 2,
-stroke: none,
-align: center + horizon,
-[#image("images/4/ben/1-2.svg", height: 3cm)], 
-[#image("images/4/ben/1-1.svg", height: 3cm)], 
-)
-（1：1分；2：1分；）
-]
+  #align(left)[#strong[4-1]]
+  #align(
+    center,
+  )[
+    #table(
+      columns: 2, stroke: none, align: center + horizon, [#image("images/4/ben/1-2.svg", height: 3cm)], [#image("images/4/ben/1-1.svg", height: 3cm)],
+    )
+    （1：1分；2：1分；）
+  ]
 ]
 #linebreak()
 
@@ -684,21 +725,20 @@ align: center + horizon,
 #strong[III]：[K(2,2,2-cryptand)]#sub[2] [La#sub[2] (Cp#super[2])#sub[4] (C#sub[6]H#sub[6])]
 #answer-box[
   #align(left)[#strong[4-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 1,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image1.svg", width: 9cm) #linebreak() -3价（2+0.5分）],
-      [#image("images/4/ben/image2.svg", width: 9cm) #linebreak() -2价（2+0.5分）],
-      )]]
+      columns: 1, stroke: none, align: center + horizon, [#image("images/4/ben/image1.svg", width: 9cm) #linebreak() -3价（2+0.5分）], [#image("images/4/ben/image2.svg", width: 9cm) #linebreak() -2价（2+0.5分）],
+    )
+  ]
+]
 #answer-box[
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 1,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image3.svg", width: 9cm) #linebreak() -2价（3+0.5分）],
+      columns: 1, stroke: none, align: center + horizon, [#image("images/4/ben/image3.svg", width: 9cm) #linebreak() -2价（3+0.5分）],
     )
   ]
 ]
@@ -714,13 +754,11 @@ Hückel 规则预测，[C#sub[6]H#sub[6]]#super[4-] 是一个六中心、10
 的价态。
 #answer-box[
   #align(left)[#strong[4-3-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image5.svg", height: 3cm) #v(2em)],
-      [#image("images/4/ben/image6.svg", height: 3cm) #linebreak()],
+      columns: 2, stroke: none, align: center + horizon, [#image("images/4/ben/image5.svg", height: 3cm) #v(2em)], [#image("images/4/ben/image6.svg", height: 3cm) #linebreak()],
     )
     （#strong[B]：2分；#strong[C]：2+0.5分）
   ]
@@ -731,13 +769,11 @@ Hückel 规则预测，[C#sub[6]H#sub[6]]#super[4-] 是一个六中心、10
 Sm 的价态。
 #answer-box[
   #align(left)[#strong[4-3-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image7.svg", height: 3cm) #linebreak() 苯环#r[-4]价],
-      [#image("images/4/ben/image8.svg", width: 3cm) #v(2em)],
+      columns: 2, stroke: none, align: center + horizon, [#image("images/4/ben/image7.svg", height: 3cm) #linebreak() 苯环#r[-4]价], [#image("images/4/ben/image8.svg", width: 3cm) #v(2em)],
     )
     （#strong[D]：3+1+1分；#strong[E]：1分）
   ]
@@ -751,13 +787,11 @@ EPR（电子顺磁共振）监测，证实该反应生成了瞬态有机中间�
 Sm(III) 的产物 #strong[F]。画出 #strong[M#sub[1]] 与 #strong[F] 的结构。
 #answer-box[
   #align(left)[#strong[4-4-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image9.svg", width: 2cm)],
-      [#image("images/4/ben/image10.svg", height: 3cm)],
+      columns: 2, stroke: none, align: center + horizon, [#image("images/4/ben/image9.svg", width: 2cm)], [#image("images/4/ben/image10.svg", height: 3cm)],
     )
     （#strong[M#sub[1]]：1分；#strong[F]：2分）
   ]
@@ -781,14 +815,11 @@ Sm 的价态。
 已知 #strong[Int1]\~#strong[3] 为理论计算出较稳定的中间体，且由 #strong[Int1] 转化为 #strong[Int2] 时经历了价态与 #strong[M#sub[2]] 相同的物种。画出 #strong[Int1]\~#strong[3]。
 #answer-box[
   #align(left)[#strong[4-5]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 3,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/4/ben/image14.svg", height: 3cm)],
-      [#image("images/4/ben/image15.svg", height: 3cm)],
-      [#image("images/4/ben/image16.svg", height: 3cm)],
+      columns: 3, stroke: none, align: center + horizon, [#image("images/4/ben/image14.svg", height: 3cm)], [#image("images/4/ben/image15.svg", height: 3cm)], [#image("images/4/ben/image16.svg", height: 3cm)],
     )
     （#strong[Int1]：2分；#strong[Int2]：2分，苯环不被还原扣1分；#strong[Int3]：2分）
   ]
@@ -848,75 +879,85 @@ f区元素由于其复杂的配位构型，形成的晶体往往具有复杂的�
     spacing: 2em, figure(image("images/5/X7/5.png", width: 40%), caption: [图二]), figure(image("images/5/X7/6.png", width: 40%), caption: [图三]),
   )]
 #answer-box[
-#align(left)[#strong[5-1]]
-#align(center)[
-#r[4#sub[1]]：过(1/4, 1/2)和(3/4, 0)；#r[4#sub[3]]：过(1/4, 0)和(3/4, 1/2)。#linebreak()
-（类型一个2分，坐标一个1分，每多一个扣1分，不倒扣，满分8分）
+  #align(left)[#strong[5-1]]
+  #align(
+    center,
+  )[
+    #r[4#sub[1]]：过(1/4, 1/2)和(3/4, 0)；#r[4#sub[3]]：过(1/4, 0)和(3/4, 1/2)。#linebreak()
+    （类型一个2分，坐标一个1分，每多一个扣1分，不倒扣，满分8分）
+  ]
 ]
-]
-  #linebreak()
+#linebreak()
 
 #strong[5-2] 该晶体可以看做稀土元素的 #strong[B] 氟酸盐，其中阴离子有两种，一种是孤立阴离子，另一种沿 $c$ 轴形成一维长链。#linebreak()
 
 #strong[5-2-1] 画出孤立阴离子的结构，不要求电荷。
 #answer-box[
-#align(left)[#strong[5-2-1]]
-#align(center)[
-#image("images/5/crystal/image5.svg", height: 3cm) #linebreak() （2分，不要求Al元素符号）
-]
+  #align(left)[#strong[5-2-1]]
+  #align(
+    center,
+  )[
+    #image("images/5/crystal/image5.svg", height: 3cm) #linebreak() （2分，不要求Al元素符号）
+  ]
 ]
 #linebreak()
 
 #strong[5-2-2] 一维长链的实验式与孤立阴离子相同，其中八面体共顶点连接，长链之间以类似拉链的交错方式堆积。画出该长链的结构，要求画出一个完整的重复单元，不要求电荷。
 #answer-box[
-#align(left)[#strong[5-2-2]]
-#align(center)[
-#image("images/5/crystal/image6.svg", height: 6cm) #linebreak() （4分，不要求Al元素符号）
-]
+  #align(left)[#strong[5-2-2]]
+  #align(
+    center,
+  )[
+    #image("images/5/crystal/image6.svg", height: 6cm) #linebreak() （4分，不要求Al元素符号）
+  ]
 ]
 #linebreak()
 
 #strong[5-3] 判断该晶体的点阵类型。
 #answer-box[
-#align(left)[#strong[5-3]]
-#align(center)[
-#r[体心四方点阵]（2分）
-]
+  #align(left)[#strong[5-3]]
+  #align(center)[
+    #r[体心四方点阵]（2分）
+  ]
 ]
 #linebreak()
 
 #strong[5-4] 已知该晶体存在一族滑移面，除此以外不存在简单平移以外的任何对称元素。给出任一个滑移面作为代表，要求给出其位置与方向。
 #answer-box[
-#align(left)[#strong[5-4]]
-#align(center)[
-过$c=1/4$或$3/4$、沿001方向的#r[a滑移面]，\ 或过$c=0$或$1/2$、沿001方向的#r[b滑移面]。#linebreak()
-（类型1分，方向1分，位置1分，共3分）
-]
+  #align(left)[#strong[5-4]]
+  #align(
+    center,
+  )[
+    过$c=1/4$或$3/4$、沿001方向的#r[a滑移面]，\ 或过$c=0$或$1/2$、沿001方向的#r[b滑移面]。#linebreak()
+    （类型1分，方向1分，位置1分，共3分）
+  ]
 ]
 #linebreak()
 
 #strong[5-5] 已知晶胞参数为 $a = 19.964 " Å"$，$c = 14.373 " Å"$，密度 $rho = 5.082 " g·cm"^(-3)$，稀土元素的质量分数为 $55.47 %$。通过计算与推理给出该物质的化学式。
 #answer-box[
-#align(left)[#strong[5-5]]
-#align(center)[
-设化学式为A#sub[x] (BF#sub[5])#sub[y]。\ 由配位数可知，A高于6配位，B为6配位，推测A为稀土元素。
-$ Z M = rho N_A V = 17531 "g·mol"^(-3) $ $ x Z = (17531 times 55.47%) / M_A $
-尝试所有稀土元素，当且仅当A为La或Eu时$x Z$为整数（分别为70或64）。#linebreak()
-而由于不存在A在四次轴上，$x Z$必为4的倍数，排除La。\ 取$x=1, Z=64$，经尝试知$y=1$即B为Al。#linebreak()
-化学式为#r[EuAlF#sub[5]]。#linebreak()
-（分子量1分，推断过程2分，结果1分，共4分）
-]
+  #align(left)[#strong[5-5]]
+  #align(
+    center,
+  )[
+    设化学式为A#sub[x] (BF#sub[5])#sub[y]。\ 由配位数可知，A高于6配位，B为6配位，推测A为稀土元素。
+    $ Z M = rho N_A V = 17531 "g·mol"^(-3) $ $ x Z = (17531 times 55.47%) / M_A $
+    尝试所有稀土元素，当且仅当A为La或Eu时$x Z$为整数（分别为70或64）。#linebreak()
+    而由于不存在A在四次轴上，$x Z$必为4的倍数，排除La。\ 取$x=1, Z=64$，经尝试知$y=1$即B为Al。#linebreak()
+    化学式为#r[EuAlF#sub[5]]。#linebreak()
+    （分子量1分，推断过程2分，结果1分，共4分）
+  ]
 ]
 #linebreak()
 
 #strong[5-6] 写出 Eu 和 Al
 的化学环境数。（提示：存在一些环境几乎完全相同的原子，建议通过对称性严格推理）
 #answer-box[
-#align(left)[#strong[5-6]]
-#align(center)[
-Eu：#r[4]；Al：#r[5]#linebreak()
-（各3分，共6分；若Eu答1种、Al答3种，则各得1分）
-]
+  #align(left)[#strong[5-6]]
+  #align(center)[
+    Eu：#r[4]；Al：#r[5]#linebreak()
+    （各3分，共6分；若Eu答1种、Al答3种，则各得1分）
+  ]
 ]
 #linebreak()
 #v(5em)
@@ -983,7 +1024,9 @@ $m = n + 1$（闭式） $m = n + 2$（巢式） $m = n + 3$（蛛网式）#lineb
   #align(center)[氢气（1分）]
   \
   #align(left)[#strong[6-1-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     [NH#sub[4]][B#sub[10]H#sub[13]]；无氧化性和其他特殊性质的强酸，如盐酸；#r[3c-2e比2c-2e更缺电子]。#linebreak()
     直接和硼原子相连的氢是带负电的，因为氢的电负性比硼原子要大；而氢桥键上的氢因为电荷更为分散，负电性没有那么强，并且这个缺电子键比普通的共价键更加活泼的，更容易断裂发生反应。同样是两个电子氢桥键有三个原子。#linebreak()
     （化学式1分，试剂1分，解释2分，共4分）
@@ -995,11 +1038,15 @@ $m = n + 1$（闭式） $m = n + 2$（巢式） $m = n + 3$（蛛网式）#lineb
 碱的存在下可以发生碱裂解反应和加合反应。如下是加合反应的一个例子，形成 1:2
 型加合物。在另外一些情况下，硼烷与配体也可能生成 1:1 型的加合物。#linebreak()
 
-#figure(image("images/6/M1 几何造物——基础硼烷化学 4.svg", width: 50%), caption: [])#linebreak()
+#figure(
+  image("images/6/M1 几何造物——基础硼烷化学 4.svg", width: 50%), caption: [],
+)#linebreak()
 
 以下则是硼烷的碱裂解反应的一个例子：#linebreak()
 
-#figure(image("images/6/M1 几何造物——基础硼烷化学 5.svg", width: 50%), caption: [])#linebreak()
+#figure(
+  image("images/6/M1 几何造物——基础硼烷化学 5.svg", width: 50%), caption: [],
+)#linebreak()
 
 #strong[6-1-2-1] 考虑以下碱裂解机理的模型，判断选项中哪一个最可能是硼烷发生碱裂解反应的位点。并画出反应的一个关键中间体。（Lewis
 碱用 L 表示）#linebreak()
@@ -1007,7 +1054,13 @@ $m = n + 1$（闭式） $m = n + 2$（巢式） $m = n + 3$（蛛网式）#lineb
   center,
 )[
   #stack(
-    dir: ltr, spacing: 1em, figure(image("images/6/M1 几何造物——基础硼烷化学 1.svg", width: 20%), caption: [A]), figure(image("images/6/M1 几何造物——基础硼烷化学 2.svg", width: 20%), caption: [B]), figure(image("images/6/M1 几何造物——基础硼烷化学 3.svg", width: 20%), caption: [C]),
+    dir: ltr, spacing: 1em, figure(
+      image("images/6/M1 几何造物——基础硼烷化学 1.svg", width: 20%), caption: [A],
+    ), figure(
+      image("images/6/M1 几何造物——基础硼烷化学 2.svg", width: 20%), caption: [B],
+    ), figure(
+      image("images/6/M1 几何造物——基础硼烷化学 3.svg", width: 20%), caption: [C],
+    ),
   )
 ]#linebreak()
 
@@ -1023,14 +1076,18 @@ $m = n + 1$（闭式） $m = n + 2$（巢式） $m = n + 3$（蛛网式）#lineb
     #image("images/6/boron/image1.svg", height: 3cm)#linebreak()
     （选择2分，结构2分，共4分）
   ]
-  \ 
+  \
   #align(left)[#strong[6-1-2-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     BH#sub[3]CO #h(3em) B#sub[4]H#sub[8]CO \（第一个1分，第二个2分，共3分）
   ]
-  \ 
+  \
   #align(left)[#strong[6-1-2-3]]
-  #align(center)[
+  #align(
+    center,
+  )[
     产物：H#sub[2] #h(3em) Na[B#sub[10]H#sub[12]CN]；中间体：NaB#sub[10]H#sub[14]CN#linebreak()
     （一空1分，共3分）
   ]
@@ -1051,13 +1108,17 @@ Wade 构型是如何变化的。并解释最后一步反应进行的动力。已
 #figure(image("images/6/M1/image7.emf.svg", width: 50%), caption: [])#linebreak()
 #answer-box[
   #align(left)[#strong[6-1-3-1]]
-  #align(center)[
- A：B#sub[10]H#sub[14] (NEt#sub[3]) #sub[2]；B：B#sub[10]H#sub[12] (NEt#sub[3]) #sub[2]；C：[NEt#sub[3]H][B#sub[10]H#sub[10]]；\ 巢式、蛛网式、闭式；形成更稳定的产物。#linebreak()
+  #align(
+    center,
+  )[
+    A：B#sub[10]H#sub[14] (NEt#sub[3]) #sub[2]；B：B#sub[10]H#sub[12] (NEt#sub[3]) #sub[2]；C：[NEt#sub[3]H][B#sub[10]H#sub[10]]；\ 巢式、蛛网式、闭式；形成更稳定的产物。#linebreak()
     （化学式各1分，构型各0.5分；解释0.5分，共5分）
   ]
-  \ 
+  \
   #align(left)[#strong[6-1-3-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     X：1,2-C#sub[2]B#sub[4]H#sub[6]；Y：1,6-C#sub[2]B#sub[4]H#sub[6]；\ 巢式到闭式；碳的#r[电负性]大于硼，是碳硼烷的一大负电中心，使两个#r[负电中心远离]的异构体更加稳定，在加热下可以生成更稳定的#r[热力学产物]。#linebreak()
     （化学式各1分，两个构型共1分，解释三点每点1分，共5分）
   ]
@@ -1069,12 +1130,18 @@ Wade 构型是如何变化的。并解释最后一步反应进行的动力。已
   center,
 )[
   #stack(
-    dir: ttb, spacing: 1em, figure(image("images/6/M1 几何造物——基础硼烷化学 6.svg", width: 25%), caption: []), figure(image("images/6/M1 几何造物——基础硼烷化学 7.svg", width: 30%), caption: []),
+    dir: ttb, spacing: 1em, figure(
+      image("images/6/M1 几何造物——基础硼烷化学 6.svg", width: 25%), caption: [],
+    ), figure(
+      image("images/6/M1 几何造物——基础硼烷化学 7.svg", width: 30%), caption: [],
+    ),
   )
 ]
 #answer-box[
   #align(left)[#strong[6-2-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     在第一个配体亲核进攻形成中间体后，第二个配体的进攻有两种选择：进攻氢桥键上的同一个硼原子或另一个硼原子。显然，这种进攻受到#r[空间位阻]的影响，#r[体积大的试剂（SEt#sub[2]）]不易在同一个硼原子上，进攻不同硼原子之后氢桥键发生对称裂解。#r[体积小的试剂（NH#sub[3]）]的进攻则发生不对称裂解。#linebreak()
     （2分，答到空间位阻1分，判断两种试位阻大小1分）
   ]
@@ -1083,7 +1150,9 @@ Wade 构型是如何变化的。并解释最后一步反应进行的动力。已
 
 #strong[6-2-2] 癸硼烷体系的电子效应十分有趣。思考每个硼连接原子的电负性差异，完成以下反应。癸硼烷环系的标号如下图所示。已知癸硼烷化学式为 $B_10 H_14$。#linebreak()
 
-#figure(image("images/6/M1/image10.emf.svg", width: 15%), caption: [癸硼烷编号图])#linebreak()
+#figure(
+  image("images/6/M1/image10.emf.svg", width: 15%), caption: [癸硼烷编号图],
+)#linebreak()
 
 #strong[6-2-2-1] 给出癸硼烷中硼原子的化学环境数，并比较它们周围的电子云密度。（提示：2号位比1号位富电子）。#linebreak()
 
@@ -1100,13 +1169,13 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
     4种；2, 4 > 1, 3 > 5, 7, 8, 10 > 6, 9#linebreak()
     （化学环境1分，排序2分，全对才给分，共3分）
   ]
-  \ 
+  \
   #align(left)[#strong[6-2-2-2]]
   #align(center)[
     #image("images/6/boron/image2.svg", width: 4cm)#linebreak()
     （2分）
   ]
-  \ 
+  \
   #align(left)[#strong[6-2-2-3]]
   #align(center)[
     6-B#sub[10]H#sub[13]Me；MeLi可能与硼烷的桥氢反应#linebreak()
@@ -1114,7 +1183,6 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
   ]
 ]
 #linebreak()
-
 
 #strong[6-2-3] 由于碳原子的引入，碳硼烷的性质与硼烷有所差异。仔细思考，回答下列问题。#linebreak()
 
@@ -1142,24 +1210,23 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
   ]
   \
   #align(left)[#strong[6-2-3-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #box(image("images/6/boron/image3.svg", height: 3cm))#h(1em)#linebreak()
     （2分）
   ]
   \
   #align(left)[#strong[6-2-3-3]]
-  #align(center)[
-    化学选择性：因为乙醇钠#r[碱性相对较弱]，所以不易像^n BuLi一样拔C上的质子，而是进攻硼原子；#r[B---O键很强]，有利于脱硼裂解硼烷。#linebreak()
+  #align(
+    center,
+  )[
+    化学选择性：因为乙醇钠#r[碱性相对较弱]，所以不易像^n
+    BuLi一样拔C上的质子，而是进攻硼原子；#r[B---O键很强]，有利于脱硼裂解硼烷。#linebreak()
     区域选择性：#r[B正电性高于C]，优先进攻B；3位与6位的硼原子距离两个碳原子#r[距离最近]，受到吸电子效应最强，正电性最强，亲核试剂易于进攻。#linebreak()
     中间体：#table(
-      columns: 4,
-      stroke: none,
-      align: center + horizon,
-      [#image("images/6/boron/image4.svg", height: 2.5cm)],
-      [（或],
-      [#image("images/6/boron/image5.svg", height: 2.5cm)],
-      [）],
-      )
+      columns: 4, stroke: none, align: center + horizon, [#image("images/6/boron/image4.svg", height: 2.5cm)], [（或], [#image("images/6/boron/image5.svg", height: 2.5cm)], [）],
+    )
     （选择性1点1分，答出3点即得满分3分；中间体2分，共5分）
   ]
 ]
@@ -1181,7 +1248,9 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 原子的影响，计算冰的残余熵。（提示：冰的晶体结构与石英类似。）
 #answer-box[
   #align(left)[#strong[7-1-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     对于1 mol水分子形成的冰，每个H原子都有两种排布方式：
     $ Omega_0 = 2^(2 N_A) $
     每个O原子周围合法（恰好2个H）的概率：
@@ -1197,19 +1266,20 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 
 #strong[7-1-2] 显然这种近似方法（Pauling近似）与真实结果有一定的偏差。具体而言，偏差来源于对局部环状系统状态数的错误计算。通过计算如下体系的状态数（6个氧原子通过氢键形成一个环，环外的氢键构型都已完全确定，如右图所示），预测该计算对真实结果是低估还是高估。
 
-
 #figure(image("images/X11/1.jpg", width: 25%), caption: [六元环体系])#linebreak()
 #answer-box[
   #align(left)[#strong[7-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #r[低估]。#linebreak()
     根据Pauling近似，内部6个H有 $2^6 = 64$ 种排布，每个O合法率 $1/2$，得
     $ Omega_0 = 64 times (1/2)^6 = 1 $
     但实际该环体系有#r[两种合法情况]：
     #stack(
-    dir: ltr, spacing: 1em, image("images/7/image2.svg", height: 4cm), image("images/7/image3.svg", height: 4cm))
-    因此Pauling近似低估了有环体系的熵。
-    （判断正确1分，两种情况各1分，共3分）
+      dir: ltr, spacing: 1em, image("images/7/image2.svg", height: 4cm), image("images/7/image3.svg", height: 4cm),
+    )
+    因此Pauling近似低估了有环体系的熵。 （判断正确1分，两种情况各1分，共3分）
   ]
 ]
 #linebreak()
@@ -1219,7 +1289,9 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 #strong[7-2-1] 假设晶格中每个格点的周围位数均为 $r$，求每个原子的平均自旋量子数 $overline(S)$，保留隐函数形式。（提示：$tanh x = (e^x - e^(-x))/(e^x + e^(-x))$）$J > 0$ 时，体系为铁磁性或顺磁性的条件为何？相变温度为多少？
 #answer-box[
   #align(left)[#strong[7-2-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     每个原子的平均自旋为 $overline(S)$，平均场下每个原子与 $r$ 个自旋为 $overline(S)$ 的相邻原子耦合。#linebreak()
     自旋向上/向下的能量：
     $ E_+ = - r J overline(S),#h(1em)E_- = + r J overline(S) $
@@ -1228,8 +1300,7 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
     $ P_- = (exp(-r J overline(S)/(k_B T)))/(exp(r J overline(S)/(k_B T)) + exp(-r J overline(S)/(k_B T))) $
     自洽场方程：
     $ overline(S) = tanh(r J overline(S)/(k_B T)) $
-    当 $T > T_c$ 为顺磁性，$T < T_c$ 为铁磁性。
-    居里温度：
+    当 $T > T_c$ 为顺磁性，$T < T_c$ 为铁磁性。 居里温度：
     $T_c = (r J)/k_B$
     （能量、概率、自洽场方程各1分，自洽场方程正确得3分；居里温度计算过程1分，答案1分；顺磁/铁磁条件2分，共7分）
   ]
@@ -1261,7 +1332,9 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 #strong[7-2-3-1] 为什么要做如此处理，而不沿用之前的公式？
 #answer-box[
   #align(left)[#strong[7-2-3-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     反铁磁性物质中自旋倾向于#r[交替排列]，任一个原子受到的作用能都大大偏离平均场，体系不符合平均场的假设。（一点1分，共3分）
   ]
 ]
@@ -1270,15 +1343,16 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 #strong[7-2-3-2] 推导 $overline(S)_A$ 与 $overline(S)_B$ 满足的隐函数方程组，并给出判断其磁性性质的条件和相变温度。（提示：根据物理实际对解进行猜测）
 #answer-box[
   #align(left)[#strong[7-2-3-2]]
-  #align(center)[
-    划分两子格 $A$、$B$，每个 $A$ 与 $r$ 个 $B$ 相连。
-    能量：
+  #align(
+    center,
+  )[
+    划分两子格 $A$、$B$，每个 $A$ 与 $r$ 个 $B$ 相连。 能量：
     $ E_(A,+) = -r J overline(S)_B,#h(1em)E_(A,-) = +r J overline(S)_B $
     $ E_(B,+) = -r J overline(S)_A,#h(1em)E_(B,-) = +r J overline(S)_A $
     自洽场方程组：
     $ cases(
-      overline(S)_A = tanh(r J overline(S)_B/(k_B T)),
-      overline(S)_B = tanh(r J overline(S)_A/(k_B T))
+      overline(S)_A = tanh(r J overline(S)_B/(k_B T)), overline(S)_B = tanh(r J overline(S)_A/(k_B T)),
+
     ) $
     当 $overline(S)_A = overline(S)_B$ 时，$J<0$，仅零解（顺磁）；\
     当 $overline(S)_A = - overline(S)_B$ 时，有非零解（反铁磁）。\
@@ -1306,10 +1380,13 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 #strong[7-3-1-1] 思考三个两两相邻的格点中各填入一个有自旋的磁性原子，给出该体系的最低能量结构（有多种情况）。
 #answer-box[
   #align(left)[#strong[7-3-1-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     三角形三个格点两两相邻，最低能量结构（自旋两上一下或两下一上）：
     #stack(
-    dir: ltr, spacing: 1em, image("images/7/image9.svg", height: 2cm) ,image("images/7/image10.svg", height: 2cm))
+      dir: ltr, spacing: 1em, image("images/7/image9.svg", height: 2cm), image("images/7/image10.svg", height: 2cm),
+    )
     （画出其他旋转情况也可，共2分）
   ]
 ]
@@ -1320,7 +1397,9 @@ MeLi 的物质的量，不考虑空气与水的参与，提出一种可能的原
 Pauling 近似计算得出的两种格点的残余熵。
 #answer-box[
   #align(left)[#strong[7-3-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     一个三角形中自旋有8种排布，其中6种能量最低，合法率 $ P = 3/4 $#linebreak()
     三角形格点（$N$个格点对应 $2N$ 个三角形）：
     $ Omega = 2^N P^(2N) = (9/8)^N $
@@ -1370,7 +1449,13 @@ Pauling 近似计算得出的两种格点的残余熵。
 #strong("8-1") 酸性的比较
 #linebreak()/*#h(2em)*/#strong("8-1-1") 请比较下列两组物质的酸性大小，按从大到小排序并简述理由#linebreak()
 #h(2em) (1) #h(1em) (a) $"Ph""CO""CH"_3$ #h(1em) (b) $"Ph""CO""NH"_2$ #h(1em) (c) $"Ph""COOH"$#linebreak()
-#h(2em) (2) #h(1em) (a) #box(image("images/8/jichu/基础有机化学 5.1.svg", width: 60pt), baseline: 40%) #h(1em) (b) #box(image("images/8/jichu/基础有机化学 5.2.svg", width: 60pt), baseline: 40%) #h(1em) (c) #box(image("images/8/jichu/基础有机化学 5.3.svg", width: 60pt), baseline: 40%)
+#h(2em) (2) #h(1em) (a) #box(
+  image("images/8/jichu/基础有机化学 5.1.svg", width: 60pt), baseline: 40%,
+) #h(1em) (b) #box(
+  image("images/8/jichu/基础有机化学 5.2.svg", width: 60pt), baseline: 40%,
+) #h(1em) (c) #box(
+  image("images/8/jichu/基础有机化学 5.3.svg", width: 60pt), baseline: 40%,
+)
 #linebreak()/*#h(2em)*/#strong("8-1-2") 请根据下列一组数据，解释产生该现象的原因
 (tips: 只用解释递变规律)
 #table(
@@ -1378,7 +1463,10 @@ Pauling 近似计算得出的两种格点的残余熵。
 )
 #answer-box[
   #align(left)[#strong("8-1-1")]
-  #align(center)[(1) #r[(c)>(b)>(a)] \ 理由: 电负性依次增强，酸性依次增强#linebreak() (2) #r[(a)>(c)>(b) ]\ 理由: C的杂化中含s轨道成分越多，电负性越强，酸性就越强\ （2分，2分，其中每个排序和理由各1分）]
+  #align(
+    center,
+  )[(1) #r[(c)>(b)>(a)] \ 理由: 电负性依次增强，酸性依次增强#linebreak() (2) #r[(a)>(c)>(b) ]\ 理由:
+    C的杂化中含s轨道成分越多，电负性越强，酸性就越强\ （2分，2分，其中每个排序和理由各1分）]
   #linebreak()
   #align(left)[#strong("8-1-2")] #align(center)[理由: 电负性越大，吸电子效应越强，酸性越强\ （2分）]
   \
@@ -1395,7 +1483,17 @@ Pauling 近似计算得出的两种格点的残余熵。
 ) #h(2em) (e) #box(
   align(center)[#image("images/8/jichu/基础有机化学 7.5.svg", width: 30pt)], width: 30pt, baseline: 40%,
 ) #h(2em)
-#linebreak()/*#h(1.8em)*/#strong("8-2-2") (a) #box(image("images/8/jichu/基础有机化学 8.1.svg", width: 50pt), baseline: 40%) #h(1em) (b) #box(image("images/8/jichu/基础有机化学 8.2.svg", width: 50pt), baseline: 40%) #h(1em) (c) #box(image("images/8/jichu/基础有机化学 8.3.svg", width: 50pt), baseline: 40%) #h(1em) (d) #box(image("images/8/jichu/基础有机化学 8.4.svg", width: 50pt), baseline: 40%) #h(1em) (e) #box(image("images/8/jichu/基础有机化学 8.5.svg", width: 50pt), baseline: 40%) #h(1em)
+#linebreak()/*#h(1.8em)*/#strong("8-2-2") (a) #box(
+  image("images/8/jichu/基础有机化学 8.1.svg", width: 50pt), baseline: 40%,
+) #h(1em) (b) #box(
+  image("images/8/jichu/基础有机化学 8.2.svg", width: 50pt), baseline: 40%,
+) #h(1em) (c) #box(
+  image("images/8/jichu/基础有机化学 8.3.svg", width: 50pt), baseline: 40%,
+) #h(1em) (d) #box(
+  image("images/8/jichu/基础有机化学 8.4.svg", width: 50pt), baseline: 40%,
+) #h(1em) (e) #box(
+  image("images/8/jichu/基础有机化学 8.5.svg", width: 50pt), baseline: 40%,
+) #h(1em)
 #answer-box[
   #align(left)[#strong[8-2-1]]
   #align(center)[
@@ -1411,7 +1509,9 @@ Pauling 近似计算得出的两种格点的残余熵。
 #figure(image("images/8/1.svg", width: 65%))
 #answer-box[
   #align(left)[#strong[8-3]]
-  #align(center)[
+  #align(
+    center,
+  )[
     与一般α-卤代酮不同，该反应先发生#r[差向异构化]（底物α位去质子化再质子化，构型翻转），随后 #r[CN⁻进攻羰基]生成醇氧负离子，再经#r[分子内SN2闭环]得到环氧化合物，立体化学由差向异构化后的构型决定。#linebreak()
     （指出差异1分，差向异构化机理2分，分子内SN2闭环1分）
   ]
@@ -1420,8 +1520,12 @@ Pauling 近似计算得出的两种格点的残余熵。
 #figure(image("images/8/3.svg", width: 80%))
 #answer-box[
   #align(left)[#strong[8-4]]
-  #align(center)[
-    #stack(dir:ltr, spacing:1em, image("images/8/4-1.svg", width:20%), image("images/8/4-2.svg", width:20%))
+  #align(
+    center,
+  )[
+    #stack(
+      dir: ltr, spacing: 1em, image("images/8/4-1.svg", width: 20%), image("images/8/4-2.svg", width: 20%),
+    )
 
     \
     #r[消除反应]
@@ -1439,7 +1543,9 @@ Pauling 近似计算得出的两种格点的残余熵。
 #figure(image("images/8/4.svg", width: 60%))
 #answer-box[
   #align(left)[#strong[8-5]]
-  #align(center)[
+  #align(
+    center,
+  )[
     最不适合条件：#r[(a)（LDA/环己烷）]#linebreak()
     原因：环己烷非极性，无法溶剂化Li⁺，与醇氧负离子结合，使其失去对α-溴碳的亲核进攻能力，无法闭环。(b)、(c)、(d)均为可行条件。\
     （1分）
@@ -1448,7 +1554,9 @@ Pauling 近似计算得出的两种格点的残余熵。
 #strong[8-6]试分别比较一氟乙酸和一氯乙酸在气相与溶液相的酸性，简要解释原因。
 #answer-box[
   #align(left)[#strong[8-6]]
-  #align(left)[
+  #align(
+    left,
+  )[
     (1) 气相中：#r[一氯乙酸 > 一氟乙酸]。#linebreak()
     原因：氯原子因极化率远大于氟，其易变形的弥散电子云能更有效地分散羧酸根上的负电荷，从而降低阴离子能量，而氟的致密电子云几乎无法提供这种稳定作用。#linebreak()
     (2) 溶液相（水）中：#r[一氟乙酸 > 一氯乙酸]。#linebreak()
@@ -1470,14 +1578,11 @@ Pauling 近似计算得出的两种格点的残余熵。
 14，据此写出以下反应的产物。
 #answer-box[
   #align(left)[#strong[9-1-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 3,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[A]] #linebreak() #image("images/9/propylane/image2.svg", height:2cm)],
-      [#align(left)[#strong[B]] #linebreak() #image("images/9/propylane/image3.svg", height:2cm)],
-      [#align(left)[#strong[C]] #linebreak() #image("images/9/propylane/image4.svg", height:2cm)],
+      columns: 3, stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[A]] #linebreak() #image("images/9/propylane/image2.svg", height: 2cm)], [#align(left)[#strong[B]] #linebreak() #image("images/9/propylane/image3.svg", height: 2cm)], [#align(left)[#strong[C]] #linebreak() #image("images/9/propylane/image4.svg", height: 2cm)],
     )
     （#strong[A]~2分，#strong[B], #strong[C]~各1分，共4分）
   ]
@@ -1490,14 +1595,11 @@ Pauling 近似计算得出的两种格点的残余熵。
 #figure(image("images/9/X13-2.svg", width: 50%))#linebreak()
 #answer-box[
   #align(left)[#strong[9-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 3,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#image("images/9/propylane/image6.svg", height: 2cm)],
-      [#image("images/9/propylane/image7.svg", height: 2cm)],
-      [#image("images/9/propylane/image8.svg", height: 2cm)],
+      columns: 3, stroke: 0.144pt + luma(0), align: center + horizon, [#image("images/9/propylane/image6.svg", height: 2cm)], [#image("images/9/propylane/image7.svg", height: 2cm)], [#image("images/9/propylane/image8.svg", height: 2cm)],
     )
     （一个2分，第一个不计分，共4分）
   ]
@@ -1520,17 +1622,11 @@ L，NTs 记为 X。#linebreak()
 #figure(image("images/9/X13 [3,3,3]-螺桨烷的制备 4 (1).svg", width: 50%))#linebreak()
 #answer-box[
   #align(left)[#strong[9-2-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 3,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[Int1]] #linebreak() #image("images/9/propylane/image11.svg", height: 2.8cm)],
-      [#align(left)[#strong[Int2]] #linebreak() #image("images/9/propylane/image12.svg", height: 2.8cm)],
-      [#align(left)[#strong[Int3]] #linebreak() #image("images/9/propylane/image13.svg", height: 2.8cm)],
-      [#align(left)[#strong[Int4]] #linebreak() #image("images/9/propylane/image14.svg", height: 2.8cm)],
-      [#align(left)[#strong[Int5]] #linebreak() #image("images/9/propylane/image15.svg", height: 2.8cm)],
-      [#align(left)[#strong[Int6]] #linebreak() #image("images/9/propylane/image16.svg", height: 2.8cm)],
+      columns: 3, stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[Int1]] #linebreak() #image("images/9/propylane/image11.svg", height: 2.8cm)], [#align(left)[#strong[Int2]] #linebreak() #image("images/9/propylane/image12.svg", height: 2.8cm)], [#align(left)[#strong[Int3]] #linebreak() #image("images/9/propylane/image13.svg", height: 2.8cm)], [#align(left)[#strong[Int4]] #linebreak() #image("images/9/propylane/image14.svg", height: 2.8cm)], [#align(left)[#strong[Int5]] #linebreak() #image("images/9/propylane/image15.svg", height: 2.8cm)], [#align(left)[#strong[Int6]] #linebreak() #image("images/9/propylane/image16.svg", height: 2.8cm)],
     )
     （#strong[Int2]、#strong[Int3]各2分，其余一个1分，共8分）
   ]
@@ -1538,13 +1634,11 @@ L，NTs 记为 X。#linebreak()
 #strong[9-2-2] 使用氘代溶剂进行反应，发现产物中有两个碳上的氢被氘代。已知氘由 #strong[Int3] 平衡得到的一不含N的中间体通过活泼氢交换的方式进入底物，据此画出该中间体，并指出产物中被氘代的氢连在哪个碳上。
 #answer-box[
   #align(left)[#strong[9-2-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [中间体： #image("images/9/propylane/image17.svg", height: 3cm)],
-      [氘代位点： #image("images/9/propylane/image18.svg", height: 3cm)],
+      columns: 2, stroke: 0.144pt + luma(0), align: center + horizon, [中间体： #image("images/9/propylane/image17.svg", height: 3cm)], [氘代位点： #image("images/9/propylane/image18.svg", height: 3cm)],
     )
     （中间体2分，氘代位点一个1分，共4分）
   ]
@@ -1556,15 +1650,11 @@ L，NTs 记为 X。#linebreak()
 #strong[9-2-3-1] 画出 #strong[Int1']、#strong[Int2']、#strong[VP] 与 #strong[IP] 的结构。
 #answer-box[
   #align(left)[#strong[9-2-3-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[Int1']] #linebreak() #image("images/9/propylane/image19.svg", height: 3cm)],
-      [#align(left)[#strong[Int2']] #linebreak() #image("images/9/propylane/image20.svg", height: 3cm)],
-      [#align(left)[#strong[VP]] #linebreak() #image("images/9/propylane/image21.svg", height: 2.5cm)],
-      [#align(left)[#strong[IP]] #linebreak() #image("images/9/propylane/image22.svg", height: 3cm)],
+      columns: 2, stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[Int1']] #linebreak() #image("images/9/propylane/image19.svg", height: 3cm)], [#align(left)[#strong[Int2']] #linebreak() #image("images/9/propylane/image20.svg", height: 3cm)], [#align(left)[#strong[VP]] #linebreak() #image("images/9/propylane/image21.svg", height: 2.5cm)], [#align(left)[#strong[IP]] #linebreak() #image("images/9/propylane/image22.svg", height: 3cm)],
     )
     （#strong[IP]~2分，其余一个1分，共5分）
   ]
@@ -1596,51 +1686,40 @@ Ganoapplanin的骨架由一个6/6/6/6四环骨架组成，包含一个四邻位�
 #strong[10-1-1] 南方片段的合成如下，已知 #strong[C] 中不含 I，画出 #strong[A] \~ #strong[D] 的结构简式，注意立体化学。
 #answer-box[
   #align(left)[#strong[10-1-1]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[A]] #linebreak() #image("images/10/gano/image2.svg", height: 3cm)],
-      [#align(left)[#strong[B]] #linebreak() #image("images/10/gano/image3.svg", height: 2.5cm)],
-      [#align(left)[#strong[C]] #linebreak() #image("images/10/gano/image4.svg", height: 2cm)],
-      [#align(left)[#strong[D]] #linebreak() #image("images/10/gano/image5.svg", height: 2cm)],
+      columns: 2, stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[A]] #linebreak() #image("images/10/gano/image2.svg", height: 3cm)], [#align(left)[#strong[B]] #linebreak() #image("images/10/gano/image3.svg", height: 2.5cm)], [#align(left)[#strong[C]] #linebreak() #image("images/10/gano/image4.svg", height: 2cm)], [#align(left)[#strong[D]] #linebreak() #image("images/10/gano/image5.svg", height: 2cm)],
     )
     （#strong[A]~3分，其余2分，共9分）
   ]
 ]
 #linebreak()
 
-#figure(image("images/10/X5 Ganoapplanin的全合成 1.svg", width: 90%), caption: [])#linebreak()
+#figure(
+  image("images/10/X5 Ganoapplanin的全合成 1.svg", width: 90%), caption: [],
+)#linebreak()
 
 #strong[10-1-2] 醌单缩醛片段与两片段拼接的合成路线如下，画出 #strong[E] \~ #strong[H] 的结构，并画出 #strong[H] 转化为产物的关键中间体。提示：加入 #strong[X] 前未经过后处理。
 
 #linebreak()
 
-#figure(image("images/10/X5 Ganoapplanin的全合成 2.svg", width: 90%), caption: [])
+#figure(
+  image("images/10/X5 Ganoapplanin的全合成 2.svg", width: 90%), caption: [],
+)
 #answer-box[
   #align(left)[#strong[10-1-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: 2,
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[E]] #linebreak() #image("images/10/gano/image7.svg", height: 3cm)],
-      [#align(left)[#strong[F]] #linebreak() #image("images/10/gano/image8.svg", height: 3cm)],
-      [#align(left)[#strong[G]] #linebreak() #image("images/10/gano/image9.svg", height: 3cm)],
-      [#align(left)[#strong[H]] #linebreak() #image("images/10/gano/image10.svg", height: 3cm)],
+      columns: 2, stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[E]] #linebreak() #image("images/10/gano/image7.svg", height: 3cm)], [#align(left)[#strong[F]] #linebreak() #image("images/10/gano/image8.svg", height: 3cm)], [#align(left)[#strong[G]] #linebreak() #image("images/10/gano/image9.svg", height: 3cm)], [#align(left)[#strong[H]] #linebreak() #image("images/10/gano/image10.svg", height: 3cm)],
     )
     #linebreak()
     中间体：#linebreak()
     #table(
-      columns: 5,
-      stroke: none,
-      align: center + horizon,
-      image("images/10/gano/image11.svg", height: 0.5cm),
-      image("images/10/gano/image12.svg", height: 2.5cm),
-      image("images/10/gano/image13.svg", height: 2.5cm),
-      image("images/10/gano/image14.svg", height: 2.5cm),
-      image("images/10/gano/image15.svg", height: 2.5cm),
+      columns: 5, stroke: none, align: center + horizon, image("images/10/gano/image11.svg", height: 0.5cm), image("images/10/gano/image12.svg", height: 2.5cm), image("images/10/gano/image13.svg", height: 2.5cm), image("images/10/gano/image14.svg", height: 2.5cm), image("images/10/gano/image15.svg", height: 2.5cm),
     )
     （产物一个2分，中间体第一个1分，其他一个2分，共17分）
   ]
@@ -1649,28 +1728,25 @@ Ganoapplanin的骨架由一个6/6/6/6四环骨架组成，包含一个四邻位�
 
 #strong[10-1-3] 后期氧化态调整过程十分有趣，请仔细考虑每一种试剂的作用，画出 #strong[I] \~ #strong[O] 的结构。#linebreak()
 
-#figure(image("images/10/X5 Ganoapplanin的全合成 3 (1).svg", width: 100%), caption: [])
+#figure(
+  image("images/10/X5 Ganoapplanin的全合成 3 (1).svg", width: 100%), caption: [],
+)
 #answer-box[
   #align(left)[#strong[10-1-3]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: (23%,23%,23%),
-      stroke: none,
-      align: center + horizon,
-      [#align(left)[#strong[I]] #linebreak() #image("images/10/gano/image17.svg", height: 4cm)],
-      [#align(left)[#strong[J]] #linebreak() #image("images/10/gano/image18.svg", height: 4cm)],
-      [#align(left)[#strong[K]] #linebreak() #image("images/10/gano/image19.svg", height: 4cm)],
-      )]]
-      #answer-box[
-  #align(center)[
+      columns: (23%, 23%, 23%), stroke: none, align: center + horizon, [#align(left)[#strong[I]] #linebreak() #image("images/10/gano/image17.svg", height: 4cm)], [#align(left)[#strong[J]] #linebreak() #image("images/10/gano/image18.svg", height: 4cm)], [#align(left)[#strong[K]] #linebreak() #image("images/10/gano/image19.svg", height: 4cm)],
+    )
+  ]
+]
+#answer-box[
+  #align(
+    center,
+  )[
     #table(
-      columns: (23%,23%,23%),
-      stroke: none,
-      align: center + horizon,
-      [#align(left)[#strong[L]] #linebreak() #image("images/10/gano/image20.svg", height: 4cm)],
-      [#align(left)[#strong[M]] #linebreak() #image("images/10/gano/image21.svg", height: 4cm)],
-      [#align(left)[#strong[N]] #linebreak() #image("images/10/gano/image22.svg", height: 4cm)],
-      [#align(left)[#strong[O]] #image("images/10/gano/image23.svg", height: 4cm)]
+      columns: (23%, 23%, 23%), stroke: none, align: center + horizon, [#align(left)[#strong[L]] #linebreak() #image("images/10/gano/image20.svg", height: 4cm)], [#align(left)[#strong[M]] #linebreak() #image("images/10/gano/image21.svg", height: 4cm)], [#align(left)[#strong[N]] #linebreak() #image("images/10/gano/image22.svg", height: 4cm)], [#align(left)[#strong[O]] #image("images/10/gano/image23.svg", height: 4cm)],
     )
     #linebreak()
     （#strong[L]~3分，其他一个2分，共15分）
@@ -1681,7 +1757,9 @@ Ganoapplanin的骨架由一个6/6/6/6四环骨架组成，包含一个四邻位�
 #strong[10-1-4] 整条合成路线的最大难点在于如何将两个片段高效地拼接在一起、并进一步合成关键环系。事实上，在发现以上路线前，研究团队尝试了多种不同策略，但全都失败了。请思考底物结构特点，给出产生该现象的合理原因。
 #answer-box[
   #align(left)[#strong[10-1-4]]
-  #align(center)[
+  #align(
+    center,
+  )[
     四联取代的芳基位阻极大，且偶联产物的6/6/6/6环系极刚性，难修饰（4分，一点2分）
   ]
 ]
@@ -1691,20 +1769,17 @@ Ganoapplanin的骨架由一个6/6/6/6四环骨架组成，包含一个四邻位�
 的合成路线也十分有趣。请根据提示，补全路径中 Ganoapplanin
 生物合成路线中的关键中间体 #strong[P] \~ #strong[T] 的结构简式，不要求立体化学。#linebreak()
 
-#figure(image("images/10/X5 Ganoapplanin的全合成 4 (1).svg", width: 100%), caption: [])
+#figure(
+  image("images/10/X5 Ganoapplanin的全合成 4 (1).svg", width: 100%), caption: [],
+)
 
 #answer-box[
   #align(left)[#strong[10-2]]
-  #align(center)[
+  #align(
+    center,
+  )[
     #table(
-      columns: (27%,27%,27%),
-      stroke: 0.144pt+luma(0),
-      align: center + horizon,
-      [#align(left)[#strong[P]] #linebreak() #image("images/10/gano/image25.svg", height:10%)],
-      [#align(left)[#strong[Q]] #linebreak() #image("images/10/gano/image26.svg", height:15%)],
-      [#align(left)[#strong[R]] #linebreak() #image("images/10/gano/image27.svg", height:15%)],
-      [#align(left)[#strong[S]] #linebreak() #image("images/10/gano/image28.svg", height:15%)],
-      [#align(left)[#strong[T]] #linebreak() #image("images/10/gano/image29.svg", height:15%)],
+      columns: (27%, 27%, 27%), stroke: 0.144pt + luma(0), align: center + horizon, [#align(left)[#strong[P]] #linebreak() #image("images/10/gano/image25.svg", height: 10%)], [#align(left)[#strong[Q]] #linebreak() #image("images/10/gano/image26.svg", height: 15%)], [#align(left)[#strong[R]] #linebreak() #image("images/10/gano/image27.svg", height: 15%)], [#align(left)[#strong[S]] #linebreak() #image("images/10/gano/image28.svg", height: 15%)], [#align(left)[#strong[T]] #linebreak() #image("images/10/gano/image29.svg", height: 15%)],
     )
     （一个2分，共10分）
   ]
